@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rutika Chougule | Java Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d1b2a;--panel:#14263a;--line:#26415c;--text:#e6edf5;--soft:#9db0c6;--orange:#f89820;--blue:#6ea8d8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:16px/1.65 Inter,system-ui,sans-serif}
+.wrap{max-width:1100px;margin:auto;padding:0 1.25rem}
+h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.15}
+a{color:var(--blue)}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem;padding-top:1rem;padding-bottom:1rem}
+.top a{color:var(--soft);text-decoration:none;margin-right:1.2rem}.top a:hover{color:var(--orange)}
+.top b{font-family:'JetBrains Mono',monospace;color:var(--orange)}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:3rem;align-items:center;min-height:80vh;padding-top:3rem;padding-bottom:3rem}
+h1{font-size:clamp(2.6rem,6vw,4.2rem)}
+.role{font-size:1.4rem;color:var(--orange);margin:.8rem 0;min-height:2.4rem}
+.role::after{content:'|';animation:blink 1s steps(1) infinite}
+.hero p{color:var(--soft);max-width:34rem}
+.btn{display:inline-block;margin:1.5rem .6rem 0 0;padding:.7rem 1.3rem;border-radius:8px;border:1px solid var(--orange);color:var(--orange);text-decoration:none;font-weight:600;transition:transform .2s}
+.btn.fill{background:var(--orange);color:#0d1b2a}.btn:hover{transform:translateY(-3px)}
+pre{background:#08121e;border:1px solid var(--line);border-radius:12px;padding:1.5rem;overflow-x:auto;font:14px/1.8 'JetBrains Mono',monospace;box-shadow:0 20px 50px #0008;animation:float 6s ease-in-out infinite}
+pre i{font-style:normal;color:var(--orange)}pre em{font-style:normal;color:#8fd19e}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;text-align:center;color:var(--soft)}
+.stats strong{display:block;font:700 2.4rem 'Space Grotesk',sans-serif;color:var(--blue)}
+section{padding-top:5rem;scroll-margin-top:3rem}
+h2{font-size:2rem;margin-bottom:1.8rem}h2::after{content:'';display:block;width:60px;height:4px;background:var(--orange);margin-top:.6rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.2rem}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:1.5rem;transition:opacity .6s,transform .4s,border-color .3s}
+.box:hover{border-color:var(--orange);transform:translateY(-5px)}
+.box h3{margin-bottom:.6rem}.box p{color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.8rem}
+.chips span{font:12px 'JetBrains Mono',monospace;border:1px solid var(--line);border-radius:6px;padding:.25rem .55rem;color:var(--blue)}
+.more{display:inline-block;margin-top:1rem;color:var(--orange)}
+.job{margin-bottom:1.2rem}.job small{color:var(--orange)}
+ul{padding-left:1.2rem;color:var(--soft)}
+footer{margin-top:5rem;padding:3rem 0;text-align:center;border-top:1px solid var(--line);color:var(--soft)}
+.hide{opacity:0;transform:translateY(40px)}
+@keyframes blink{50%{opacity:0}}@keyframes float{50%{transform:translateY(-12px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+body{background:radial-gradient(circle at 85% 10%,#f8982033,transparent 40%),radial-gradient(circle at 10% 60%,#2f7fc033,transparent 45%),linear-gradient(#ffffff0a 1px,transparent 1px) 0 0/40px 40px,linear-gradient(90deg,#ffffff0a 1px,transparent 1px) 0 0/40px 40px,#070d17;background-attachment:fixed}
+#code{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.top{background:#070d17ee}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><b>&lt;Rutika /&gt;</b><nav><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#training">Training</a><a href="#education">Education</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></nav></div></div>
+<main class="wrap">
+<div class="hero">
+<div><h1>Rutika Chougule</h1><div class="role" id="role">Java Backend Developer</div>
+<p>I build secure, fast backend applications with Java and Spring Boot, with 1+ years of professional experience.</p>
+<a class="btn fill" href="#projects">See my projects</a><a class="btn" href="https://github.com/RutikaChougule">GitHub</a></div>
+<pre><i>@RestController</i>
+<i>public class</i> Developer {
+    String name = <em>"Rutika Chougule"</em>;
+    String city = <em>"Pune, India"</em>;
+
+    <i>@GetMapping</i>(<em>"/stack"</em>)
+    <i>public</i> List&lt;String&gt; stack() {
+        <i>return</i> List.of(<em>"Java"</em>,
+            <em>"Spring Boot"</em>, <em>"Kafka"</em>,
+            <em>"MySQL"</em>, <em>"Docker"</em>);
+    }
+}</pre>
+</div>
+<div class="stats"><div><strong>15+</strong>REST APIs at The Coding Cult</div><div><strong>60%</strong>lower chat message latency</div><div><strong>20%</strong>lower database latency</div></div>
+<section id="skills"><h2>Tech stack</h2><div class="grid"><div class="box rv"><h3>Backend</h3><div class="chips"><span>Java 8/17/21</span><span>Spring Boot</span><span>Spring MVC</span><span>Spring Security</span><span>Spring Data JPA</span><span>Hibernate</span><span>WebFlux</span><span>Microservices</span></div></div><div class="box rv"><h3>APIs and security</h3><div class="chips"><span>REST</span><span>JWT</span><span>RBAC</span><span>WebSocket</span><span>Webhooks</span><span>OpenAI</span><span>Cloudinary</span><span>Twilio WhatsApp</span></div></div><div class="box rv"><h3>Data</h3><div class="chips"><span>MySQL</span><span>SQL</span><span>Python</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span></div></div><div class="box rv"><h3>Tools</h3><div class="chips"><span>Docker</span><span>Kafka</span><span>Git</span><span>GitHub</span><span>Maven</span><span>Postman</span><span>Swagger</span><span>ngrok</span><span>IntelliJ IDEA</span></div></div></div></section>
+<section id="projects"><h2>Projects</h2><div class="grid"><article class="box rv"><h3>AI Lead Scoring Service</h3><p>Scores leads with rules plus OpenAI. Handles 10,000+ leads per batch with 90% prediction accuracy.</p><div class="chips"><span>Java 21</span><span>Spring Boot</span><span>WebFlux</span><span>OpenAI</span></div><a class="more" href="https://github.com/RutikaChougule/lead-scoring-service">View code on GitHub</a></article><article class="box rv"><h3>Real-Time Chat Application</h3><p>Event-driven messaging backend with JWT-secured APIs and about 60% lower message latency.</p><div class="chips"><span>Java</span><span>Kafka</span><span>WebSocket</span><span>Docker</span><span>MySQL</span></div></article><article class="box rv"><h3>News Opinion Mining</h3><p>Uses NLP and classification to analyse sentiment and flag low-quality news content.</p><div class="chips"><span>Python</span><span>Machine Learning</span><span>SQL</span></div></article></div></section>
+<section id="experience"><h2>Experience</h2>
+<div class="box job rv"><h3>Software Development Executive at DMCFS Pvt. Ltd., Pune</h3><small>Jan 2026 - Jun 2026</small><p>Built Spring Boot and MySQL backend modules for an AI-powered candidate onboarding system, with JWT and role-based access control, Cloudinary document upload, AI-assisted document verification and Twilio WhatsApp notifications.</p></div>
+<div class="box job rv"><h3>Associate Software Engineer at The Coding Cult, Hyderabad</h3><small>Feb 2025 - Oct 2025</small><p>Built 15+ REST APIs with Spring Boot and Spring Security, reduced database latency by 20%, built a Kafka and WebSocket chat module that cut message latency by 60%, and resolved 50+ backend issues.</p></div>
+</section>
+<section id="training"><h2>Training and internship</h2><div class="grid">
+<div class="box job rv"><h3>Java Developer Trainee</h3><small>Vibrant Minds Technologies Pvt. Ltd., Pune | Jul 2024 - Jan 2025</small><p>Completed Java Full Stack training and built backend applications using Spring Boot, REST APIs, JDBC, Hibernate and MySQL.</p></div>
+<div class="box job rv"><h3>Data Science Project Intern</h3><small>Automaton AI Infosystem Pvt. Ltd., Pune | Feb 2023 - Mar 2023</small><p>Built Python data processing pipelines with Pandas and NumPy, analysed large datasets and built proof-of-concept machine learning models.</p></div>
+</div></section>
+<section id="education"><h2>Education</h2><div class="grid">
+<div class="box rv"><h3>B.E. Computer Engineering</h3><p>Indira College of Engineering and Management, Pune University, 2021 to 2024</p></div>
+<div class="box rv"><h3>Diploma, Computer Engineering</h3><p>Government Residence Women&#39;s Polytechnic, Tasgaon, 2018 to 2021</p></div>
+</div></section>
+<section id="achievements"><h2>Achievements</h2><div class="grid">
+<div class="box rv"><h3>Smart India Hackathon 2022</h3><p>Finalist in the Software Edition of this national-level hackathon.</p></div>
+<div class="box rv"><h3>LPF Scholarship, 2021</h3><p>Awarded for outstanding academic excellence.</p></div>
+</div></section>
+<section id="certifications"><h2>Certifications</h2><div class="grid">
+<div class="box rv"><h3>Cloud</h3><p>Google Cloud Computing Foundations, Google Cloud</p></div>
+<div class="box rv"><h3>Java</h3><p>Microsoft Technology Associate: Introduction to Programming Using Java<br>Certified Full Stack Java Developer, Jan 2025</p></div>
+<div class="box rv"><h3>AI and ML</h3><p>AI/ML Project Completion Certificate, Automaton AI, Mar 2023</p></div>
+</div></section>
+<section id="contact"><h2>Contact</h2><p>Want to talk about a backend role or project?</p>
+<a class="btn fill" href="mailto:rutikachougule26@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/rutika-c-044269229/">LinkedIn</a></section>
+</main>
+<footer>&copy; 2026 Rutika Chougule</footer>
+<script>
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (!still) {
+    const roles = ['Java Backend Developer', 'Spring Boot Developer', 'REST API Builder'];
+    const el = document.getElementById('role');
+    let r = 0, n = roles[0].length, step = -1;
+    (function type() {
+        n += step;
+        el.textContent = roles[r].slice(0, n);
+        let wait = step > 0 ? 90 : 45;
+        if (n === 0) { step = 1; r = (r + 1) % roles.length; }
+        if (n === roles[r].length) { step = -1; wait = 1800; }
+        setTimeout(type, wait);
+    })();
+    const seen = new IntersectionObserver(list => list.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.remove('hide'); seen.unobserve(e.target); }
+    }));
+    document.querySelectorAll('.rv').forEach(x => { x.classList.add('hide'); seen.observe(x); });
+}
+</script>
+<canvas id="code" aria-hidden="true"></canvas>
+<script>
+(function () {
+    const c = document.getElementById('code'), x = c.getContext('2d');
+    const words = ['{ }', '</>', 'class', 'public', '@Bean', 'return', 'new', ';', '->', 'SELECT', 'git push'];
+    const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let dots = [];
+    function size() {
+        c.width = innerWidth; c.height = innerHeight;
+        dots = Array.from({ length: Math.min(45, Math.floor(innerWidth / 28)) }, (_, i) => ({
+            x: Math.random() * c.width, y: Math.random() * c.height,
+            v: 0.2 + Math.random() * 0.6, w: words[i % words.length]
+        }));
+        draw();
+    }
+    function draw() {
+        x.clearRect(0, 0, c.width, c.height);
+        x.font = '15px monospace';
+        dots.forEach((d, i) => {
+            x.fillStyle = i % 3 ? 'rgba(110,168,216,.3)' : 'rgba(248,152,32,.35)';
+            x.fillText(d.w, d.x, d.y);
+        });
+    }
+    addEventListener('resize', size);
+    size();
+    if (!calm) (function move() {
+        dots.forEach(d => { d.y -= d.v; if (d.y < 0) { d.y = c.height + 20; d.x = Math.random() * c.width; } });
+        draw();
+        requestAnimationFrame(move);
+    })();
+})();
+</script>
+</body>
+</html>
